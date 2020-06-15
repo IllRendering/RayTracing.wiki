@@ -6,7 +6,7 @@ This is the Frostbite talk it seems to start on slide 19.
 https://developer.download.nvidia.com/video/gputechconf/gtc/2019/presentation/s91023-it-just-works-ray-traced-reflections-in-battlefield-v.pdf  
 I saw Unity present on this, but I can't find that talk, he talks about it here too, check time 29:25
 https://www.youtube.com/watch?v=wbuvrAdNtmQ
-I attached my poster, but the blurb in binning intersections the blurb should say this. This reflects the changes I made after we submitted it.
+I attached my poster as https://github.com/IllRendering/RayTracing/raw/master/Papers/deferred%20rt%5B3870%5D.pdf , but the blurb in binning intersections the blurb should say this. This reflects the changes I made after we submitted it.
 
 "We have implemented a binning traversal scheme. The traversal pass counts ray visits to each cell. We prefix sum the counts, and a per ray cell pair kernel looks up each prefix by cell id and packs each pair an at array offset according to the prefix. This packs pairs with a common cell adjacent to each other. In this manner we attain the same effective layout as with sorting by cell, except that this approach is extremely rapid, incurring minimal overhead since a traversal is reduced to an increment and a store."
 
