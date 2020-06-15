@@ -1,4 +1,3 @@
-Welcome to the RayTracing wiki!
 
 # Ray Binning Research Notes
 
